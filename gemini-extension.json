@@ -1,0 +1,12 @@
+{
+  "name": "zuvosign",
+  "version": "1.1.0",
+  "description": "Send PDFs for e-signature, see who has signed, get the signed PDF, and check signed PDFs.",
+  "mcpServers": {
+    "zuvosign": {
+      "httpUrl": "https://api.zuvosign.com/mcp",
+      "oauth": { "enabled": true }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
